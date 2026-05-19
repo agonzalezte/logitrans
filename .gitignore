@@ -1,27 +1,52 @@
-# Secretos - JAMÁS subir
+# ===== SECRETOS - JAMÁS subir =====
 .env
 .env.local
+.env.development
+.env.production
 .env.*.local
 *.pem
 *.key
+secrets/
 
-# Dependencias
+# ===== Node.js =====
 node_modules/
-__pycache__/
-*.pyc
-venv/
-.venv/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.yarn/
+.pnp.*
 
-# Build / compilado
+# ===== Build / Output =====
 dist/
 build/
+out/
+.next/
+coverage/
+*.tsbuildinfo
+
+# ===== Docker =====
+# NO ignores el Dockerfile ni docker-compose.yml (esos SÍ se suben)
+# Pero sí los overrides locales:
+docker-compose.override.yml
+.docker/
+
+# ===== Logs =====
+logs/
 *.log
 
-# Sistema operativo
+# ===== Sistema operativo =====
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Editor
+# ===== Editor / IDE =====
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
+
+# ===== Testing =====
+.nyc_output/
