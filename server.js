@@ -47,7 +47,7 @@ const sharedHead = `
     --cyan:     #22d3ee;
     --red:      #f43f5e;
     --green:    #4ade80;
-    --text:     #e2e8f0;
+    --text:     #929dac;
     --muted:    #64748b;
     --font-display: 'Bebas Neue', sans-serif;
     --font-mono:    'DM Mono', monospace;
